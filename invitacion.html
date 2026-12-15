@@ -221,7 +221,7 @@
 
         <!-- CONFIRMACIÓN DE ASISTENCIA -->
 
-        <section id="confirmacion" class="container">
+        <!-- <section id="confirmacion" class="container">
 
             <div class="formulario">
 
@@ -229,43 +229,38 @@
                     ISA · <span class="quince">19.12.2026</span>
                 </div>
 
-                <h2 class="mb-4">Confirmá tu asistencia</h2>
-<!-- 
-                <p class="intro">
-                    ¡Me encantaría compartir este día con vos!
-                </p> -->
-
+                <h2 class="mb-4">Confirmá tu asistencia</h2> -->
 
                 <!-- FORMULARIO PARA INVITACIONES CON VARIOS CUPOS -->
 
-                <div id="confirmacionGrupal" hidden>
+                <!-- <div id="confirmacionGrupal" hidden>
 
                     <p class="intro-cupos">
                         Esta invitación es válida para
                         <strong id="cantidadCupos">2 personas</strong>.
                     </p>
 
-                    <form id="formConfirmacionGrupal">
+                    <form id="formConfirmacionGrupal"> -->
 
                         <!-- CANTIDAD DE ASISTENTES -->
 
-                        <div class="campo">
+                        <!-- <div class="campo">
 
                             <label for="cantidadAsistentes">
                                 ¿Cuántas personas asistirán?
                             </label>
 
                             <select id="cantidadAsistentes" required>
-                                <!-- Las opciones se generan con JavaScript -->
+
                             </select>
 
-                        </div>
+                        </div> -->
 
                         <!-- DATOS DE CADA INVITADO -->
 
-                        <div id="listaInvitados">
-                            <!-- Se generan automáticamente -->
-                        </div>
+<!--                         <div id="listaInvitados">
+ -->                            <!-- Se generan automáticamente -->
+                        <!-- </div>
 
                         <div class="campo" id="identificacionRechazo" hidden>
                             <label for="nombreRechazo">
@@ -277,11 +272,11 @@
                                 maxlength="160"
                                 autocomplete="name"
                             >
-                        </div>
+                        </div> -->
 
                         <!-- MENSAJE -->
 
-                        <div class="campo">
+                        <!-- <div class="campo">
 
                             <label for="mensajeGrupal">
                                 ¿Querés dejar un mensaje?
@@ -293,11 +288,11 @@
                                 maxlength="1500"
                                 placeholder="¡Escribí acá!"></textarea>
 
-                        </div>
+                        </div> -->
 
                         <!-- ENVÍO -->
 
-                        <div class="botones text-center">
+                        <!-- <div class="botones text-center">
 
                             <button
                                 id="enviarGrupal"
@@ -319,12 +314,12 @@
 
                     </form>
 
-                </div>
+                </div> -->
 
 
-                <form id="formConfirmacion">
-
-                    <!-- NOMBRE -->
+<!--                 <form id="formConfirmacion">
+ -->
+                    <!-- NOMBRE --><!-- 
 
                     <div class="campo">
 
@@ -338,11 +333,11 @@
                             maxlength="80"
                             required>
 
-                    </div>
+                    </div> -->
 
 
                     <!-- APELLIDO -->
-
+<!-- 
                     <div class="campo">
 
                         <label for="apellido">Apellido *</label>
@@ -355,12 +350,12 @@
                             maxlength="80"
                             required>
 
-                    </div>
+                    </div> -->
 
 
                     <!-- CONFIRMACIÓN DE ASISTENCIA -->
 
-                    <fieldset>
+<!--                     <fieldset>
 
                         <legend>¿Confirmás tu asistencia? *</legend>
 
@@ -387,16 +382,16 @@
 
                         </label>
 
-                    </fieldset>
+                    </fieldset> -->
 
 
                     <!-- CAMPOS SI CONFIRMA ASISTENCIA -->
 
-                    <div id="camposAsistencia" class="oculto">
-
+<!--                     <div id="camposAsistencia" class="oculto">
+ -->
                         <!-- RESTRICCIÓN ALIMENTARIA -->
 
-                        <fieldset>
+                        <!-- <fieldset>
 
                             <legend>
                                 ¿Tenés alguna restricción alimentaria?
@@ -425,12 +420,12 @@
 
                             </label>
 
-                        </fieldset>
+                        </fieldset> -->
 
 
                         <!-- DETALLE DE RESTRICCIÓN -->
 
-                        <div class="campo oculto" id="cajaDetalle">
+                       <!--  <div class="campo oculto" id="cajaDetalle">
 
                             <label for="detalle">¿Cuál? *</label>
 
@@ -443,12 +438,12 @@
 
                         </div>
 
-                    </div>
+                    </div> -->
 
 
                     <!-- MENSAJE PARA ISABELA -->
 
-                    <div class="campo">
+                    <!-- <div class="campo">
 
                         <label for="mensaje">
                             ¿Querés dejar un mensaje?
@@ -461,12 +456,12 @@
                             maxlength="1500"
                             placeholder="¡Escribí acá!"></textarea>
 
-                    </div>
+                    </div> -->
 
 
                     <!-- BOTÓN DE ENVÍO -->
 
-                    <div class="botones text-center">
+                    <!-- <div class="botones text-center">
 
                         <button
                             id="enviar"
@@ -477,19 +472,44 @@
 
                         </button>
 
-                    </div>
+                    </div> -->
 
 
                     <!-- ESTADO DEL ENVÍO -->
 
-                    <div
+                   <!--  <div
                         id="estado"
                         class="estado"
                         role="status"
                         aria-live="polite">
                     </div>
 
-                </form>
+                </form> -->
+
+            </div>
+
+        </section>
+
+        <!-- CONFIRMACIÓN DE ASISTENCIA CERRADA -->
+
+        <section id="confirmacion" class="container">
+
+            <div class="formulario formulario-cerrado">
+
+                <div class="subtitulo mb-3">
+                    ISA · <span class="quince">19.12.2026</span>
+                </div>
+
+                <h2 class="mb-3">Confirmaciones cerradas</h2>
+
+                <p class="mb-3">
+                    El formulario de confirmación de asistencia 
+                    ha sido cerrado.
+                </p>
+
+                <p class="agradecimiento">
+                    ¡Gracias por ser parte de este momento tan especial!
+                </p>
 
             </div>
 

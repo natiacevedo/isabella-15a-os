@@ -1415,3 +1415,27 @@ footer {
 #formConfirmacion[hidden] {
     display: none !important;
 }
+
+.formulario-cerrado {
+    text-align: center;
+    padding: 60px 25px;
+}
+
+.formulario-cerrado p {
+    max-width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+.formulario-cerrado .agradecimiento {
+    font-style: italic;
+    opacity: 0.85;
+    margin-top: 20px;
+}
+
+.corazon-cierre {
+    font-size: 36px;
+    margin-top: 15px;
+    line-height: 1;
+}
